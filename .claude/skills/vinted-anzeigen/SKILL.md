@@ -44,7 +44,7 @@ Begründung in einem Satz ins Doc. Schätzungen als solche benennen. Bei Einzelt
 ## Text
 
 - **Titel:** höchstens etwa 60 Zeichen: Marke, Teil, Merkmal oder Farbe, Größe. Das sind die Wörter, nach denen gesucht wird.
-- **Beschreibung:** natürliches Deutsch, freundlich, 4–7 kurze Zeilen: ein Satz, wofür das Teil taugt, dann Fakten, Zustand und Mängel. Keine Floskeln, kein Druck („nur heute“), höchstens ein Emoji. Kinderkleidung für Eltern schreiben.
+- **Beschreibung:** natürliches Deutsch, freundlich, 4–7 kurze Zeilen: ein Satz, wofür das Teil taugt, dann Fakten, Zustand und Mängel. Keine Floskeln, kein Druck („nur heute“). Keine Emojis, sie kommen im Google Doc kaputt an. Kinderkleidung für Eltern schreiben.
 - **Hashtags:** 3–5 passende, keine fremden Marken.
 - Untergrenze nie in den öffentlichen Text schreiben.
 
